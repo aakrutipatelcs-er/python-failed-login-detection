@@ -1,0 +1,2 @@
+ip,failed_attempts,first_seen,last_seen,severity,reason
+192.168.1.10,5,2026-12-27T10:00:00+00:00,2026-12-27T10:04:00+00:00,HIGH,Repeated failed login attempts
